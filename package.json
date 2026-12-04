@@ -21,7 +21,7 @@
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "@podman-desktop/api": "^1.31.0",
-    "@podman-desktop/eslint-config": "0.1.0",
+    "@podman-desktop/eslint-config": "0.1.1",
     "@types/node": "^24.19.4",
     "eslint": "^10.16.0",
     "globals": "^17.14.0",
